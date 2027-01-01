@@ -12,19 +12,13 @@ I turn raw data into clear, actionable insights: extraction, cleaning, modeling,
 - **Data Analysis Instructor**, SciEdge (Excel, SQL, Power BI) · Aug – Sep 2026
 - **Data Analyst Intern**, Semicolon Codes · Dec 2025 – Jan 2026
 
-## 🛠️ Tools
+## 🛠️ Skills
 
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat&logo=plotly&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+**Analytics**  
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=white) ![DAX](https://img.shields.io/badge/DAX-1F4E79?style=for-the-badge) ![Power Query](https://img.shields.io/badge/Power_Query-217346?style=for-the-badge) ![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**AI and data engineering**  
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-6E40C9?style=for-the-badge) ![RAG](https://img.shields.io/badge/RAG-6E40C9?style=for-the-badge) ![Embeddings](https://img.shields.io/badge/Embeddings-6E40C9?style=for-the-badge) ![Vector Databases](https://img.shields.io/badge/Vector_Databases-6E40C9?style=for-the-badge) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
 
 ## 🚀 AI and applications
 
@@ -51,7 +45,6 @@ More: [Adidas retail](https://github.com/Mohab209/Adidas-Retail-Performance-Dash
 
 - Microsoft Certified: Power BI Data Analyst Associate (PL-300)
 - Joining Data in SQL · Data Preparation in Power BI · Get AI Ready · Report Design in Power BI · Introduction to DAX in Power BI
-- Data Analyst in Power BI, Data Analysis with Excel Power Tools, Excel Fundamentals (DataCamp)
 
 **Languages:** Arabic (native) · English (professional) · German (elementary)
 
