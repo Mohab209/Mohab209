@@ -43,8 +43,19 @@ More: [Adidas retail](https://github.com/Mohab209/Adidas-Retail-Performance-Dash
 
 **Ebda'a National School for Technical Sciences, Badr** · High School Diploma, AI & Data Analysis (2024 – 2027)
 
-- Microsoft Certified: Power BI Data Analyst Associate (PL-300)
-- Joining Data in SQL · Data Preparation in Power BI · Get AI Ready · Report Design in Power BI · Introduction to DAX in Power BI
+### Professional certifications
+
+| Certification | Issuer | Date |
+| --- | --- | --- |
+| **Power BI Data Analyst Associate (PL-300)** | Microsoft | Aug 2026 |
+| **SQL Associate** | DataCamp | Jul 2026 |
+| **Associate Data Analyst** | DataCamp | Jul 2026 |
+
+### Career tracks and courses
+
+- **DataCamp tracks:** Data Analyst in Power BI (50h) · Associate Data Analyst in SQL (39h) · Excel Fundamentals (14h) · Data Analysis with Excel Power Tools (10h)
+- **IBM (Coursera):** Introduction to Data Analytics · Excel Basics for Data Analysis · Data Visualization and Dashboards with Excel and Cognos · Python for Data Science, AI & Development · Python Project for Data Science
+- **Also:** Deloitte Data Analytics Job Simulation (Forage)
 
 **Languages:** Arabic (native) · English (professional) · German (elementary)
 
