@@ -54,7 +54,6 @@ More: [Adidas retail](https://github.com/Mohab209/Adidas-Retail-Performance-Dash
 ### Career tracks and courses
 
 - **DataCamp tracks:** Data Analyst in Power BI (50h) · Associate Data Analyst in SQL (39h) · Excel Fundamentals (14h) · Data Analysis with Excel Power Tools (10h)
-- **IBM (Coursera):** Introduction to Data Analytics · Excel Basics for Data Analysis · Data Visualization and Dashboards with Excel and Cognos · Python for Data Science, AI & Development · Python Project for Data Science
 - **Also:** Deloitte Data Analytics Job Simulation (Forage)
 
 **Languages:** Arabic (native) · English (professional) · German (elementary)
